@@ -28,7 +28,8 @@ python src/analysis.py
 - [Результаты программы](results/answers.txt)
 - [Пять выводов и ограничение данных](report.md)
 - [Четыре графика Matplotlib](charts/)
-- [Репозиторий GitHub](https://github.com/Goody6363/retail-superstore-project)`r`n- [Публичный дашборд DataLens](https://datalens.yandex/vdr2xqka79xyd?_share_link=public) — доступен по ссылке без входа.
+- [Репозиторий GitHub](https://github.com/Goody6363/retail-superstore-project)
+- [Публичный дашборд DataLens](https://datalens.yandex/vdr2xqka79xyd?_share_link=public) — доступен по ссылке без входа.
 - [Статус и инструкция DataLens](dashboard/README.md)
 - [Ссылка и статус публикации](dashboard/LINK.txt)
 - [Снимок публичного дашборда DataLens](dashboard/dashboard.png) — показывает три графика, два фильтра и таблицу итоговых продаж по категориям.
