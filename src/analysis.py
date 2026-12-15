@@ -46,6 +46,7 @@ def calculate(rows):
         "category_sales": category_sales, "region_sales": region_sales,
         "monthly": monthly, "best_category": best_category,
         "peak_month": peak_month, "profit_margin": total_profit / total_sales,
+        "avg_line_margin": mean([row["Profit"] / row["Sales"] for row in rows if row["Sales"] != 0]),
         "avg_line_sales": mean(sales),
     }
 
@@ -64,8 +65,14 @@ def save_answers(result):
         f"Максимум выручки за месяц: {MONTHS_RU[month - 1]} {month_year} ({format_money(result['monthly'][(month_year, month)])})",
         f"Продажи West: {format_money(result['region_sales']['West'])}; East: {format_money(result['region_sales']['East'])}",
         f"Средняя выручка на строку заказа: {format_money(result['avg_line_sales'])}",
-        f"Расчётная рентабельность (прибыль / выручка): {result['profit_margin']:.2%}",
+        f"Среднее расчётное отношение прибыли к продажам по строкам: {result['avg_line_margin']:.2%}",
+        f"Общая рентабельность (общая прибыль / общая выручка): {result['profit_margin']:.2%}",
+        "Выручка по месяцам:",
     ]
+    lines.extend(
+        f"{year}-{month:02d}: {format_money(value)}"
+        for (year, month), value in result["monthly"].items()
+    )
     out = ROOT / "results" / "answers.txt"
     out.parent.mkdir(exist_ok=True)
     out.write_text("\n".join(lines) + "\n", encoding="utf-8")
