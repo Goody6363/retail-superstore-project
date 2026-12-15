@@ -31,7 +31,7 @@ python src/analysis.py
 - [Дашборд DataLens](https://datalens.ru/vdr2xqka79xyd-obzor-prodazh-superstore) — сейчас доступен владельцу/пользователям аккаунта; публичный доступ не включён.
 - [Статус и инструкция DataLens](dashboard/README.md)
 - [Ссылка и статус публикации](dashboard/LINK.txt)
-- `dashboard/dashboard.png` пока содержит макет расположения элементов, а не скриншот сервиса.
+- [Снимок текущего дашборда DataLens](dashboard/dashboard.png) — включает три графика и фильтры; таблица пока не добавлена.
 
 ## Что сделано в DataLens
 
